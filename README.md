@@ -4,7 +4,7 @@
 **Course:** ECEN 4138 – Control Systems Analysis  
 **Instructor:** Dr. Talles Santos  
 **Fall 2026**
-
+https://github.com/magalyluna2905/Conductivity-Controller-Project/upload 
 ## 1. Introduction
 
 The motivation behind this project came from my interest in biomedical engineering and automated insulin delivery systems. The objective was to develop a controller capable of decreasing the electrical conductivity of a saltwater solution by introducing water with a lower conductivity.
